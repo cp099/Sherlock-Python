@@ -1,6 +1,6 @@
 altgraph==0.17.5
 asgiref==3.12.1
-Django==6.1.2
+Django==6.1.4
 macholib==1.16.4
 packaging==26.3
 pillow==13.0.0
